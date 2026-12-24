@@ -1,0 +1,11 @@
+streamlit
+ultralytics
+pymupdf
+sentence-transformers
+chromadb
+rank_bm25
+reportlab
+pandas
+pillow
+requests
+anthropic      # optional: only for the Claude API backend

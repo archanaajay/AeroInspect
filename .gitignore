@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Secrets: never commit keys
+.env
+.streamlit/secrets.toml
+app/.streamlit/secrets.toml
+*.key
+
+# Large or private data (kept in Google Drive / GitHub Releases instead)
+*.pt
+*.onnx
+*.db
+*.sqlite3
+vectordb/
+vectordb_backup.zip
+inspections/
+datasets/
+*.zip
+handbooks/
+*.pdf
+!docs/*.pdf
+
+# Logs
+*.log
