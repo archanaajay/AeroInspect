@@ -3,7 +3,7 @@
 **An AI copilot for aircraft surface damage inspection.**
 Upload a photo of an aircraft panel → AeroInspect finds **cracks, dents and corrosion**, pulls the matching guidance from the official **FAA maintenance handbooks with page citations**, drafts a safety-checked defect report, and hands it to a **licensed engineer to approve and sign off**.
 
-> Decision support only. AeroInspect never decides airworthiness; that always stays with a certified engineer.
+> Decision support only. AeroInspect never decides airworthiness; that always stays with the human touch, a certified engineer. 
 
 ![Inspection screen](docs/images/app_inspection.jpg)
 
